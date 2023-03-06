@@ -1,7 +1,8 @@
 ```mermaid
-graph LR;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+graph TD;
+    A((Stumbling)) --> B(Exploring)
+    B --> C{What to do?}
+    C --> D[Deliver]
+    C --> E[Sell]
+    C --> F[Own]
 ```
