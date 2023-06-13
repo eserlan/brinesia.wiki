@@ -47,19 +47,26 @@ folk live in or near the forests, and rarely feel comfortable in open areas.
 Choose one of the subraces below.
 ### Bamboo Spirit Folk
 **Ability Score Increase**. Your Charisma score increases by 1.
+
 **Vanish in the Woods**. You can take the Hide action while only lightly obscured
 if you are in a forest or jungle.
+
 **Animalistic**. You can cast speak with animals at will as a ritual.
 ### Mountain Spirit Folk
 **Ability Score Increase**. Your Constitution score increases by 1.
+
 **Peak Vitality.** You have advantage on Constitution saving throws against
 spells.
+
 **Mountain Born**. You’re acclimated to high altitude, including elevations
 above 20,000 feet. You’re also naturally adapted to cold climates, as described
 in chapter 5 of the Dungeon Master’s Guide.
 ### River Spirit Folk
 **Ability Score Increase**. Your Dexterity score increases by 1.
+
 **Underwater Breathing**. You can breathe underwater.
+
 **Natural Swimmer**. You have a swim speed of 30 feet.
+
 **Water Craving**. You either need to be submerged in water daily, or drink
 twice as much water as you would otherwise have to.
