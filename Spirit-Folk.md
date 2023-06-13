@@ -24,17 +24,23 @@ Spirit folk usually have human names, though their given names often reflect
 their ancestry.
 ## Spirit Folk Traits
 **Ability Score Increase**. Your Intelligence score increases by 2.
+
 **Age**. Spirit folk reach adulthood when they are roughly 110 years old and
 live somewhere between 600 and 700 years.
+
 **Alignment**. Perhaps because of their strong ties to the natural world, spirit
 folk tend to seek balance between extremes. They tend towards neutral
 alignments.
+
 **Size**. Spirit folk are about the same size and weight as humans. Your size
 is medium.
+
 **Speed**. Your base walking speed is 30 feet.
-Spirit Sight. You can also see in dim light as if it were bright light, and in
+
+**Spirit Sight.** You can also see in dim light as if it were bright light, and in
 darkness as if it were dim light, and you can see into the ethereal plane, all
 within 30 feet of you. You can discern color in darkness.
+
 **Languages**. You can read, speak and write Oriental and Kami.
 
 ## Subrace. 
