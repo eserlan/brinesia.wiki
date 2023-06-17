@@ -1,21 +1,11 @@
-The Groshnakh Tribe, colloquially known as "The Bloodied Spears," are a tribe renowned for their fierce and relentless nature. They epitomize the harsh, survival-of-the-fittest ethos that characterizes life in the unforgiving Mub deserts.
+Master Kardos is a man of wisdom, understanding the value of both practical knowledge and spiritual insight. Therefore, if the younglings, including Verfarkas, come to him seeking guidance about the Karmic Orb, he might suggest the following:
 
-**Lifestyle and Habits:**
+1. **Research and Study**: As a wizard, Kardos knows the value of knowledge. He would probably recommend that they study ancient texts, historical records, arcane scrolls, anything they can get their hands on that might provide more information about the orb's origin and its potential uses.
 
-The Groshnakh Tribe is nomadic, constantly on the move across the vast expanse of the desert and savannas. This constant mobility is driven by a ceaseless quest for battles to prove their strength and resources to sustain their people. Each encampment is temporary, staying only as long as there is a challenge to be faced or a resource to be exploited.
+2. **Elemental Spirits Connection**: Kardos, being well-versed with elemental and spirit magic, might suggest reaching out to the elemental spirits. These spirits are ancient, and they might have witnessed events or contain knowledge about the Orb.
 
-**Skills and Combat Techniques:**
+3. **Examine the Orb**: Kardos could encourage them to observe the orb closely, study its energy patterns and the way it reacts to different stimuli. This could provide clues to its nature and purpose.
 
-Groshnakh warriors are renowned for their exceptional combat skills. They favor the spear, a weapon that epitomizes their direct and aggressive approach to combat. Warriors often decorate their weapons and armor with the blood of their enemies, a gruesome testament to their prowess in battle. The tribe's relentless ferocity makes them formidable opponents and valuable mercenaries.
+4. **Seek Wise Counsel**: Beyond his own knowledge, Kardos would likely advise the younglings to seek the wisdom of others. This could mean reaching out to other tribal elders, shamans, or even venturing outside the tribe to consult with other knowledgeable figures. This would not only expand their understanding of the orb but also potentially establish important connections and alliances.
 
-**Culture and Traditions:**
-
-Groshnakh culture centers around conflict and warfare. Their rites of passage, social hierarchy, and cultural practices are all steeped in martial tradition. Achievements in battle are the primary measure of status within the tribe. Ritual combat and war games are common, serving both as training exercises and a way to resolve internal disputes.
-
-**Relationship with Other Tribes:**
-
-The Groshnakh's warlike nature and brutal customs often put them at odds with other tribes. However, their prowess as fighters is universally recognized and respected. Despite frequent conflicts, the Groshnakh have managed to carve out a niche for themselves as mercenaries and shock troops, providing a valuable service to other groups in need of their combat skills.
-
-**Role within the Region:**
-
-While their aggressive behavior and disregard for diplomacy can make them a destabilizing force, the Groshnakh also serve an important function in the region. Their martial abilities make them effective protectors against external threats, and their mercenary services can tip the scales in conflicts. As long as there is war, there is a place for the Groshnakh.
+5. **Preparation for Possible Dangers**: Finally, Kardos would remind them that the Karmic Orb, given its unknown and potentially dangerous powers, should be treated with caution. He would likely advise them to strengthen their own magical defenses, prepare for possible conflicts, and always consider the potential consequences of their actions involving the orb.
