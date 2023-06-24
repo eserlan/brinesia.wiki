@@ -1,21 +1,41 @@
-**Storm Guard** 
+**Organization Name:** Storm Choosers
 
-**Organization Type:** Military 
+**Type:** Military
 
-**Headquarters:** Storm Fortress, Szélvészvár
+**Short Description:** The Storm Choosers are a highly skilled and respected order of warriors tasked with the protection and security of Szélvészvár and its surrounding areas, often acting as a first line of defense against external threats and providing a safe base for explorers of the Mubian desert.
 
-**Leader:** Currently led by Zoltán, a revered and respected figure amongst the Storm Guard.
+**Location/Headquarters:** Szélvészvár
 
-**Members:** Composed of a diverse group of warriors, including seasoned fighters, skilled archers, and astute strategists. Members are carefully selected for their loyalty, honor, and dedication to the protection of Szélvészvár.
+**Leadership:** Led by Zoltán, a seasoned warrior with a distinguished record of service, known for his diplomacy and leadership skills.
 
-**Goals:** The primary goal of the Storm Guard is to safeguard Szélvészvár and its inhabitants. This includes defending the city against any external threats, maintaining law and order within the city, and supporting expeditions into the Mubian desert in search of ancient artifacts.
+**Membership:** Comprised of elite warriors handpicked for their bravery, skill, and dedication to the protection of Szélvészvár.
 
-**Recruitment & Training:** Potential recruits undergo rigorous physical and mental tests before they are considered for the Storm Guard. Once selected, they are trained in combat, survival skills, diplomacy, and the history and traditions of the Storm Guard. The training process is intense and only the most dedicated and skilled recruits make it to the end.
+**Goals:** The primary goal of the Storm Choosers is the protection and security of Szélvészvár and its people, along with the facilitation of safe and successful exploration expeditions into the Mubian desert.
 
-**Rituals & Traditions:** The Storm Guard uphold various rituals and traditions, most of which revolve around the veneration of the Storm God. This includes a sacred oath-taking ceremony when a new member joins the Storm Guard, and a solemn ritual to honor fallen members. The annual Feast of the Storm is another major tradition, celebrating the Storm God and the victories of the Storm Guard.
+**Tactics/Methods:** The Storm Choosers employ a blend of traditional Stormber combat techniques and strategies with adaptations suited to the challenging desert conditions.
 
-**Relationship with Szélvészvár:** The Storm Guard are highly respected within Szélvészvár. They are seen as the city's defenders and are generally well-regarded by the populace. Their presence provides a sense of safety and stability, particularly for those planning to venture into the harsh and treacherous Mubian desert. 
+**Allies and Enemies:** Allied with the Stormber tribe and the city of Szélvészvár, potentially at odds with any groups posing a threat to the city or the desert expeditions.
 
-**Notable Exploits:** The Storm Guard has had many notable exploits, from successful defenses against raids from hostile tribes to successful rescue missions in the Mubian desert. The most notable recent exploit was the negotiation of a peace treaty with a neighboring orc tribe, led by Zoltán.
+**Reputation:** Highly respected within Szélvészvár and neighboring communities for their effective defense and honorable conduct.
 
-**Challenges:** Despite their strength and organization, the Storm Guard faces several challenges. The harsh climate of the Mubian desert, the unpredictability of the ancient artifacts, and potential hostilities from neighboring tribes pose constant threats. Additionally, managing the balance between their role as defenders and the political expectations from the Royal authority in Pagen is a delicate task.
+**Organizational Structure:** A hierarchical order with Zoltán at the helm, followed by lieutenants and then the rank and file warriors.
+
+**Membership Requirements:** Candidates must prove their combat prowess, loyalty to Szélvészvár, and commitment to the order's cause.
+
+**Rites and Rituals:** Members undergo a solemn initiation ceremony, swearing their loyalty to the order and the city.
+
+**Symbol:** The symbol of the Storm Choosers is a stylized depiction of a desert storm, symbolizing their connection to Szélvészvár and their dedication to its protection.
+
+**Current Status/Challenges:** Continually tasked with defending Szélvészvár from potential threats and ensuring the safety of desert explorations.
+
+**History:** Formed in response to the need for a dedicated force to protect Szélvészvár and facilitate the recovery of ancient Mubian artifacts.
+
+**Notable Members:** Zoltán, the current leader.
+
+**Famous/Infamous Events:** Successfully negotiated a peace treaty with a neighboring orc tribe.
+
+**Public Perception:** Widely respected and seen as heroes.
+
+**Internal Conflicts:** Potential conflicts might arise from differing opinions on tactics, leadership decisions, or interactions with allies and enemies.
+
+**Trivia/Interesting Facts:** Despite their fearsome reputation, the Storm Choosers place great value on diplomacy and peaceful resolution of conflicts where possible.
