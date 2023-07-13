@@ -1,6 +1,6 @@
 # I asked
 
-Pls extrapolate on what the next actions the Younglings could take
+>Pls extrapolate on what the next actions the Younglings could take
 
 Based on the session logs, the group known as the Younglings are currently exploring a Dwarven vault filled with traps, guardians, and likely, secrets. Here are some potential next actions they could take:
 
