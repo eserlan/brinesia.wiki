@@ -1,4 +1,4 @@
-#I asked
+# I asked
 
 Pls extrapolate on what the next actions the Younglings could take
 
@@ -21,13 +21,13 @@ Based on the session logs, the group known as the Younglings are currently explo
 Please note that these are suggestions based on the information available, and the best course of action would depend on the specific details of the campaign and the characters' abilities, resources, and goals.
 
 
-#Chad's code
+# Chad's code
 
-`
+```
 # Add brief summary to the dataframe
 session_logs_df = pd.DataFrame([{"ID": log['id'], 
                                  "Name": log['page']['name'], 
                                  "Brief Summary": log['page']['briefSummary'], 
                                  "Description": log['page']['description']} for log in session_logs])
 session_logs_df
- `
+```
