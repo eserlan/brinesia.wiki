@@ -24,6 +24,21 @@ Please note that these are suggestions based on the information available, and t
 # Chad's code
 
 ```
+
+# Find all connections related to the CCategory 'Session Log'
+session_log_connections = [conn for conn in campaign_data['conns'] if conn['fromid'] == ccategory_page['id'] or conn['toid'] == ccategory_page['id']]
+
+# Extract the connected entity IDs
+connected_entity_ids = {conn['fromid'] for conn in session_log_connections if conn['fromid'] != ccategory_page['id']}
+connected_entity_ids.update(conn['toid'] for conn in session_log_connections if conn['toid'] != ccategory_page['id'])
+
+# Find the connected entities in the 'pages' data
+session_logs = [page for page in campaign_data['pages'] if page['id'] in connected_entity_ids]
+
+# Create a dataframe to display the session logs in table form
+session_logs_df = pd.DataFrame([{"ID": log['id'], "Concept": log['concept'], "Name": log['page']['name']} for log in session_logs])
+session_logs_df
+
 # Add brief summary to the dataframe
 session_logs_df = pd.DataFrame([{"ID": log['id'], 
                                  "Name": log['page']['name'], 
