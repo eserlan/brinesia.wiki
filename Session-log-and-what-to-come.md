@@ -1,0 +1,21 @@
+I asked
+
+Pls extrapolate on what the next actions the Younglings could take
+
+Based on the session logs, the group known as the Younglings are currently exploring a Dwarven vault filled with traps, guardians, and likely, secrets. Here are some potential next actions they could take:
+
+1. **Further Exploration:** The vault is likely vast and filled with many hidden rooms and secrets. The Younglings could continue their exploration, being cautious of potential traps and guardians that still might be lurking around. They could look for maps, clues, or other indications of areas they haven't yet explored.
+
+2. **Study the Orb:** The Younglings have found an Orb and experienced a vision. They could spend time studying the Orb, trying to understand its properties, origins, and purpose. This could involve magical analysis, historical research, or even seeking advice from knowledgeable allies or sources.
+
+3. **Research Dwarven History:** Given that they are in a Dwarven vault, understanding more about Dwarven culture, history, and engineering could help them navigate the vault more effectively. This might involve reading any inscriptions or carvings they come across, or recalling relevant historical or cultural facts.
+
+4. **Prepare for Potential Conflicts:** The presence of guardians suggests that the vault is still being protected, and there could be more formidable opponents ahead. The Younglings might want to ensure they are in top fighting condition, checking their equipment, healing any wounds, and maybe even setting up defensive measures or plans.
+
+5. **Find an Exit:** Depending on the situation, finding an exit or escape route could be a priority, especially if they have already retrieved valuable items like the Orb. Ensuring a safe way out would be crucial, especially if they have stirred up the vault's defenses.
+
+6. **Reach out to Allies or Mentors:** The Younglings could reach out to their mentors or allies for advice, especially if they are unsure of their next steps or if they face an obstacle they can't overcome on their own. They may have tools or knowledge that could be helpful.
+
+7. **Plan for what to do with the Orb:** If the Orb turns out to be powerful or valuable, the Younglings will need to decide what to do with it. This could involve selling it, using it, hiding it, or potentially returning it to its rightful owners.
+
+Please note that these are suggestions based on the information available, and the best course of action would depend on the specific details of the campaign and the characters' abilities, resources, and goals.
