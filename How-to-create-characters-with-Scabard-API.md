@@ -1,54 +1,38 @@
-Sure, here's a step-by-step guide on how to create and update a character in Scabard:
+Here's the revised step-by-step guide with your specific details:
 
-### Creating a New Character:
+1. **NPC Conceptualization**: Come up with the basic details of your NPC, such as their name, occupation, and role in the campaign.
 
-1. **Login to your Scabard account.**
-   Visit Scabard's website and login with your credentials.
+2. **Text Generation**: Use an AI-based text generator (like OpenAI's GPT model) to elaborate on the NPC's details. The AI text generator should fill out the following template:
 
-2. **Navigate to the campaign.**
-   From your dashboard, click on the campaign you want to create a character in.
+    - Name: 
+    - Age & Date of Birth: 
+    - Catchphrase: 
+    - Short Description: 
+    - Appearance: 
+    - Clothing/Gear: 
+    - Location/Home Base: 
+    - Personality/Temperament: 
+    - Abilities/Skills, Occupation: 
+    - Long-Term Goals:
+    - Short-Term Goals:
+    - Personal History, Religion, and Relationships:
+    - Quests:
+    - Dark Secret:
 
-3. **Create a new character.**
-   Click on "New Character" from the sidebar menu. This will open a new form for creating a character.
+3. **Image Prompt Creation**: Based on the text description, create a short, descriptive prompt for the NPC. This will be used to generate an image of the character.
 
-4. **Fill in the details.**
-   Fill in the necessary fields such as character name, description, and others according to your character concept.
+4. **Image Generation**: Use an AI-based image generator to create an image of the NPC based on the prompt you've created.
 
-5. **Save the character.**
-   Once you have filled in the character details, click on "Save". Your character will now be created and added to your campaign.
+5. **CURL Command Formatting**: Ensure that your CURL command is properly formatted to avoid errors. If your description or secrets contain both single quotes (') and double quotes ("), you should either escape the double quotes (\") or use single quotes (') consistently to avoid syntax errors. 
 
-### Updating an Existing Character:
+6. **Scabard API Usage**: With the generated text and image at hand, you can now make a POST request to Scabard's REST API to create the character:
 
-1. **Login to your Scabard account.**
-   Visit Scabard's website and login with your credentials.
+    ```bash
+    curl -X POST https://www.scabard.com/api/v0/campaign/2507706/character/[thing_id] -H "username: espene" -H "accessKey: [your_accessKey]" -d 'name=[name]' -d 'briefSummary=[briefSummary]' -d 'description=[description]' -d 'secrets=[secrets]' -d 'concept=Character'
+    ```
 
-2. **Navigate to the campaign and character.**
-   From your dashboard, click on the campaign that your character is in. Then find the character you want to update in the list of characters.
+    Replace `[thing_id]` with the appropriate character's ID and `[your_accessKey]` with your current valid access key. Also, fill in `[name]`, `[briefSummary]`, `[description]`, and `[secrets]` with the generated details of the character.
 
-3. **Open the character for editing.**
-   Click on the character's name to open their details, then click on "Edit" to open the form for updating the character.
+7. **Scabard API Response**: The API will return `isSuccess: true` if the character is successfully created. Check the Scabard platform to verify that the character was created as expected.
 
-4. **Update the details.**
-   Change the fields you want to update such as the character's name, description, and others according to your character concept.
-
-5. **Save the updates.**
-   Once you have made your changes, click on "Save". Your character will now be updated.
-
-### Updating a Character through Scabard's REST API:
-
-1. **Prepare the data for updating the character.**
-   Based on the Scabard's API Documentation, prepare the necessary data such as username, access key, character ID, and the updated details of the character.
-
-2. **Send a POST request to Scabard's API.**
-   Execute a curl command in your terminal, similar to the example below:
-   
-   ```bash
-   curl -X POST https://www.scabard.com/api/v0/campaign/[campaign_id]/character/[character_id] -H "username: [your_username]" -H "accessKey: [your_access_key]" -d 'name=[new_name]' -d 'briefSummary=[new_summary]' -d 'description=[new_description]' -d 'secrets=[new_secrets]' -d 'concept=Character'
-   ```
-   
-   Replace the placeholders `[campaign_id]`, `[character_id]`, `[your_username]`, `[your_access_key]`, `[new_name]`, `[new_summary]`, `[new_description]`, and `[new_secrets]` with the actual values.
-
-3. **Check the response.**
-   Scabard's API will respond with a status indicating whether the operation was successful or not. If successful, your character will now be updated. If not, check the error message for troubleshooting.
-
-Remember, using Scabard's REST API requires technical knowledge about APIs and command line interfaces. The traditional website interface is recommended for most users.
+Remember to keep track of your characters and their IDs for easy reference and management. This process allows for a systematic and efficient way to generate and populate rich, diverse characters for your campaign.
